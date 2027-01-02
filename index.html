@@ -3,48 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yamaha Tracer 9 GT | Roads of Life</title>
-    <!-- Tailwind CSS -->
+    <title>Yamaha CP3 Lineup | Tracer 9 GT &amp; MT-09</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & Rajdhani for crisp automotive/technical typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
     <style>
-        /* Dynamic Theme Variables */
         :root {
-            --accent-primary: #0055FF;      /* Icon Performance Blue */
+            --accent-primary: #0055FF;
             --accent-glow: rgba(0, 85, 255, 0.55);
-            --accent-secondary: #00E5FF;    /* Electric Cyan */
+            --accent-secondary: #00E5FF;
             --bg-dark: #06080d;
             --card-bg: rgba(12, 16, 26, 0.72);
         }
-
         body.theme-ice {
-            --accent-primary: #00D2FF;      /* Ceramic Ice */
+            --accent-primary: #00D2FF;
             --accent-glow: rgba(0, 210, 255, 0.5);
-            --accent-secondary: #FF2E4C;    /* Red Rim Accent */
+            --accent-secondary: #FF2E4C;
         }
-
         body.theme-redline {
-            --accent-primary: #E11D48;      /* Redline / Midnight Black */
+            --accent-primary: #E11D48;
             --accent-glow: rgba(225, 29, 72, 0.55);
-            --accent-secondary: #F59E0B;    /* Amber Gold Highlight */
+            --accent-secondary: #F59E0B;
         }
-
         body.theme-kamo {
-            --accent-primary: #84CC16;      /* Tech Kamo Lime */
+            --accent-primary: #84CC16;
             --accent-glow: rgba(132, 204, 22, 0.45);
             --accent-secondary: #10B981;
         }
-
-        * {
-            scroll-behavior: smooth;
-        }
-
+        html { scroll-behavior: smooth; }
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg-dark);
@@ -52,24 +40,14 @@
             overflow-x: hidden;
             transition: background-color 0.5s ease;
         }
-
-        .font-display {
-            font-family: 'Orbitron', sans-serif;
-        }
-
-        .font-tech {
-            font-family: 'Rajdhani', sans-serif;
-        }
-
-        /* Subtle Technical Grid Pattern */
+        .font-display { font-family: 'Orbitron', sans-serif; }
+        .font-tech { font-family: 'Rajdhani', sans-serif; }
         .bg-grid-pattern {
             background-image:
                 linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
                 linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
             background-size: 48px 48px;
         }
-
-        /* Glassmorphism */
         .glass {
             background: var(--card-bg);
             backdrop-filter: blur(18px);
@@ -77,79 +55,45 @@
             border: 1px solid rgba(255, 255, 255, 0.08);
             box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
         }
-
         .glass-accent {
             background: linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.01) 100%);
             backdrop-filter: blur(22px);
             -webkit-backdrop-filter: blur(22px);
             border: 1px solid rgba(255, 255, 255, 0.14);
         }
-
-        /* Dynamic Accent Utilities */
-        .accent-text {
-            color: var(--accent-primary);
-            transition: color 0.4s ease;
-        }
-        .accent-bg {
-            background-color: var(--accent-primary);
-            transition: background-color 0.4s ease;
-        }
-        .accent-border {
-            border-color: var(--accent-primary);
-            transition: border-color 0.4s ease;
-        }
+        .accent-text { color: var(--accent-primary); transition: color 0.4s ease; }
+        .accent-bg { background-color: var(--accent-primary); transition: background-color 0.4s ease; }
+        .accent-border { border-color: var(--accent-primary); transition: border-color 0.4s ease; }
         .accent-gradient-text {
             background: linear-gradient(90deg, #ffffff 0%, var(--accent-secondary) 55%, var(--accent-primary) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-
         .btn-glow {
             background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
             box-shadow: 0 0 28px var(--accent-glow);
             transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
         }
-        .btn-glow:hover {
-            transform: translateY(-2px) scale(1.02);
-            box-shadow: 0 0 42px var(--accent-glow);
-        }
-
-        /* 3D Perspective & Tilt Card with Specular Glare */
-        .perspective-1200 {
-            perspective: 1200px;
-        }
-
+        .btn-glow:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 0 42px var(--accent-glow); }
+        .perspective-1200 { perspective: 1200px; }
         .tilt-card {
             position: relative;
             transform-style: preserve-3d;
             transition: transform 0.14s ease-out, box-shadow 0.3s ease;
             overflow: hidden;
         }
-
         .tilt-card::after {
             content: '';
             position: absolute;
             inset: 0;
-            background: radial-gradient(
-                650px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-                rgba(255, 255, 255, 0.22),
-                transparent 45%
-            );
+            background: radial-gradient(650px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(255, 255, 255, 0.22), transparent 45%);
             opacity: 0;
             transition: opacity 0.25s ease;
             pointer-events: none;
             z-index: 20;
         }
-
-        .tilt-card:hover::after {
-            opacity: 1;
-        }
-
-        .tilt-content {
-            transform: translateZ(36px);
-        }
-
-        /* 3D Coverflow Carousel */
+        .tilt-card:hover::after { opacity: 1; }
+        .tilt-content { transform: translateZ(36px); }
         .carousel-scene {
             perspective: 1600px;
             width: 100%;
@@ -161,7 +105,6 @@
             overflow: hidden;
             touch-action: pan-y;
         }
-
         .carousel-card {
             position: absolute;
             width: 320px;
@@ -175,20 +118,13 @@
             border: 1px solid rgba(255, 255, 255, 0.12);
             background: #0b0f19;
         }
-
         @media (min-width: 768px) {
-            .carousel-card {
-                width: 520px;
-                height: 380px;
-            }
+            .carousel-card { width: 520px; height: 380px; }
         }
-
         .carousel-card.active {
             border-color: var(--accent-primary);
             box-shadow: 0 0 45px var(--accent-glow), 0 32px 70px rgba(0, 0, 0, 0.92);
         }
-
-        /* Ambient Glowing Orbs */
         .ambient-orb {
             position: fixed;
             border-radius: 50%;
@@ -198,68 +134,35 @@
             z-index: 0;
             transition: background 0.8s ease;
         }
-
-        /* Reveal on Scroll */
-        .reveal {
-            opacity: 0;
-            transform: translateY(36px);
-            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Subtle Floating */
-        @keyframes floatSlow {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-        }
-        .animate-float {
-            animation: floatSlow 5.5s ease-in-out infinite;
-        }
-
-        /* Modal Transitions */
-        .modal-backdrop {
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.3s ease;
-        }
-        .modal-backdrop.open {
-            opacity: 1;
-            pointer-events: auto;
-        }
-        .modal-panel {
-            transform: scale(0.92) translateY(20px);
-            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .modal-backdrop.open .modal-panel {
-            transform: scale(1) translateY(0);
-        }
+        .reveal { opacity: 0; transform: translateY(36px); transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+        .animate-float { animation: floatSlow 5.5s ease-in-out infinite; }
+        .modal-backdrop { opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
+        .modal-backdrop.open { opacity: 1; pointer-events: auto; }
+        .modal-panel { transform: scale(0.92) translateY(20px); transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+        .modal-backdrop.open .modal-panel { transform: scale(1) translateY(0); }
     </style>
 </head>
 <body class="bg-grid-pattern selection:bg-blue-600 selection:text-white">
 
-    <!-- Dynamic Ambient Glow Orbs -->
-    <div id="orb-1" class="ambient-orb w-[28rem] h-[28rem] -top-24 -left-24" style="background: var(--accent-primary);"></div>
-    <div id="orb-2" class="ambient-orb w-[26rem] h-[26rem] bottom-0 -right-24" style="background: var(--accent-secondary);"></div>
+    <div class="ambient-orb w-[28rem] h-[28rem] -top-24 -left-24" style="background: var(--accent-primary);"></div>
+    <div class="ambient-orb w-[26rem] h-[26rem] bottom-0 -right-24" style="background: var(--accent-secondary);"></div>
 
     <!-- Navigation Bar -->
     <header class="fixed top-0 inset-x-0 z-50 transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <nav class="glass rounded-2xl px-5 sm:px-7 py-3 flex items-center justify-between">
-                <!-- Brand -->
+            <nav class="glass rounded-2xl px-5 sm:px-7 py-3 flex flex-wrap items-center justify-between gap-3">
                 <a href="#hero" class="flex items-center gap-3 group">
                     <div class="w-10 h-10 rounded-xl accent-bg flex items-center justify-center shadow-lg transition-transform group-hover:rotate-12">
                         <i class="fa-solid fa-motorcycle text-white text-lg"></i>
                     </div>
                     <div class="flex flex-col">
-                        <span class="font-display font-black text-base sm:text-lg leading-none tracking-wider text-white">TRACER 9 GT</span>
-                        <span class="text-[10px] font-tech font-bold accent-text tracking-[0.22em] uppercase mt-0.5">Yamaha Sport Touring</span>
+                        <span id="nav-title" class="font-display font-black text-base sm:text-lg leading-none tracking-wider text-white">TRACER 9 GT</span>
+                        <span id="nav-sub" class="text-[10px] font-tech font-bold accent-text tracking-[0.22em] uppercase mt-0.5">Yamaha Sport Touring</span>
                     </div>
                 </a>
 
-                <!-- Desktop Links -->
                 <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
                     <a href="#hero" class="hover:text-white transition-colors">Overview</a>
                     <a href="#showcase" class="hover:text-white transition-colors">3D Showcase</a>
@@ -267,15 +170,18 @@
                     <a href="#specs" class="hover:text-white transition-colors">Specs</a>
                 </div>
 
-                <!-- Actions & Theme Switcher -->
-                <div class="flex items-center gap-3">
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <select id="bike-select" onchange="selectBike(this.value)" class="bg-slate-950/90 text-white border border-white/15 rounded-xl px-3 py-2 text-xs sm:text-sm font-tech font-bold focus:outline-none">
+                        <option value="tracer9gt" selected>Tracer 9 GT</option>
+                        <option value="mt09">MT-09</option>
+                    </select>
                     <div class="hidden sm:flex items-center gap-2 bg-black/45 p-1.5 rounded-full border border-white/10">
-                        <button onclick="setTheme('blue')" title="Icon Performance Blue" class="w-5 h-5 rounded-full bg-[#0055FF] ring-1 ring-white/40 transition-transform hover:scale-125"></button>
-                        <button onclick="setTheme('ice')" title="Ceramic Ice" class="w-5 h-5 rounded-full bg-[#00D2FF] ring-1 ring-white/40 transition-transform hover:scale-125"></button>
-                        <button onclick="setTheme('redline')" title="Redline Black" class="w-5 h-5 rounded-full bg-[#E11D48] ring-1 ring-white/40 transition-transform hover:scale-125"></button>
-                        <button onclick="setTheme('kamo')" title="Tech Kamo" class="w-5 h-5 rounded-full bg-[#84CC16] ring-1 ring-white/40 transition-transform hover:scale-125"></button>
+                        <button onclick="setTheme('blue')" title="Icon Performance Blue" class="w-4 h-4 rounded-full bg-[#0055FF] ring-1 ring-white/40 transition-transform hover:scale-125"></button>
+                        <button onclick="setTheme('ice')" title="Ceramic Ice" class="w-4 h-4 rounded-full bg-[#00D2FF] ring-1 ring-white/40 transition-transform hover:scale-125"></button>
+                        <button onclick="setTheme('redline')" title="Redline Black" class="w-4 h-4 rounded-full bg-[#E11D48] ring-1 ring-white/40 transition-transform hover:scale-125"></button>
+                        <button onclick="setTheme('kamo')" title="Tech Kamo" class="w-4 h-4 rounded-full bg-[#84CC16] ring-1 ring-white/40 transition-transform hover:scale-125"></button>
                     </div>
-                    <button onclick="openModal()" class="btn-glow px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-bold text-white whitespace-nowrap">
+                    <button onclick="openModal()" class="btn-glow px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white whitespace-nowrap">
                         Book Test Ride
                     </button>
                 </div>
@@ -284,36 +190,24 @@
     </header>
 
     <!-- HERO SECTION -->
-    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden">
-        <!-- Animated Speed-Line Particle Canvas -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-32 pb-16 overflow-hidden">
         <canvas id="hero-canvas" class="absolute inset-0 w-full h-full z-0 pointer-events-none"></canvas>
-
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
-                <!-- Left Text Content -->
                 <div class="lg:col-span-6 text-center lg:text-left space-y-6">
                     <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass border border-white/15 text-xs font-tech font-bold tracking-widest uppercase text-slate-200">
                         <span class="w-2 h-2 rounded-full accent-bg animate-pulse"></span>
-                        <span>Sport Touring Flagship • 890cc CP3</span>
+                        <span id="hero-badge">Sport Touring Flagship • 890cc CP3</span>
                     </div>
-
                     <div class="space-y-1">
-                        <p class="font-tech font-bold text-lg sm:text-xl tracking-[0.28em] uppercase accent-text">
-                            Roads of Life
-                        </p>
+                        <p id="hero-slogan" class="font-tech font-bold text-lg sm:text-xl tracking-[0.28em] uppercase accent-text">Roads of Life</p>
                         <h1 class="font-display text-4xl sm:text-6xl xl:text-7xl font-black leading-[1.05] tracking-tight text-white">
-                            TRACER <span class="accent-gradient-text">9 GT</span>
+                            <span id="hero-name-1">TRACER</span> <span id="hero-name-2" class="accent-gradient-text">9 GT</span>
                         </h1>
                     </div>
-
-                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
-                        Engineered to carve mountain passes and conquer continents. Powered by Yamaha's torque-rich
-                        <span class="text-white font-semibold">890cc inline-triple CP3 engine</span>,
-                        semi-active <span class="text-white font-semibold">KYB electronic suspension</span>, and a lean-sensitive 6-axis IMU.
+                    <p id="hero-desc" class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0">
+                        Engineered to carve mountain passes and conquer continents. Powered by Yamaha's torque-rich 890cc inline-triple CP3 engine, semi-active KYB electronic suspension, and a lean-sensitive 6-axis IMU.
                     </p>
-
-                    <!-- CTA Buttons -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
                         <a href="#specs" class="btn-glow px-7 py-3.5 rounded-2xl text-white font-bold text-sm sm:text-base flex items-center gap-3">
                             <span>Explore Specs</span>
@@ -324,8 +218,6 @@
                             <i class="fa-solid fa-calendar-check accent-text"></i>
                         </button>
                     </div>
-
-                    <!-- Mini Quick Metrics -->
                     <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-4 max-w-md mx-auto lg:mx-0">
                         <div class="glass rounded-2xl p-3 text-center">
                             <div class="font-display text-lg sm:text-2xl font-black accent-text">890cc</div>
@@ -336,53 +228,37 @@
                             <div class="text-[11px] text-slate-400 font-medium mt-0.5">Peak Power</div>
                         </div>
                         <div class="glass rounded-2xl p-3 text-center">
-                            <div class="font-display text-lg sm:text-2xl font-black text-white">220<span class="text-xs font-sans font-normal text-slate-400"> kg</span></div>
+                            <div class="font-display text-lg sm:text-2xl font-black text-white"><span id="hero-weight-mini">220</span><span class="text-xs font-sans font-normal text-slate-400"> kg</span></div>
                             <div class="text-[11px] text-slate-400 font-medium mt-0.5">Wet Weight</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Right Interactive 3D Hero Card with REAL Yamaha Tracer 9 GT Photo -->
+                <!-- Right Interactive 3D Hero Card -->
                 <div class="lg:col-span-6 perspective-1200">
                     <div id="hero-3d-card" class="tilt-card glass-accent rounded-3xl p-3 sm:p-5 animate-float border border-white/15">
                         <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-slate-950">
-                            <img
-                                id="hero-bike-img"
-                                src="https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp"
-                                alt="Yamaha Tracer 9 GT"
-                                class="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
-                                onerror="this.onerror=null; this.src='https://placehold.co/1080x577/0b0f19/00e5ff?text=Yamaha+Tracer+9+GT';"
-                            >
-                            <!-- Cinematic Gradient Vignette -->
+                            <img id="hero-bike-img" src="https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp" alt="Yamaha" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" onerror="this.onerror=null;this.src='https://placehold.co/1080x720/0b0f19/00e5ff?text=Yamaha+Showcase';">
                             <div class="absolute inset-0 bg-gradient-to-t from-[#06080d] via-transparent to-black/20"></div>
-
-                            <!-- Top 3D Badge -->
                             <div class="tilt-content absolute top-4 left-4 px-3 py-1 rounded-full glass text-[11px] font-tech font-bold uppercase tracking-widest text-white flex items-center gap-2 border border-white/15">
                                 <i class="fa-solid fa-cube accent-text"></i>
                                 <span>3D Interactive Tilt</span>
                             </div>
-
-                            <!-- Angle Switcher Pill -->
                             <div class="tilt-content absolute top-4 right-4 flex items-center gap-1 glass rounded-full p-1 border border-white/15">
                                 <button type="button" onclick="setHeroImage(0)" id="hero-btn-0" class="px-2.5 py-1 rounded-full text-[10px] font-tech font-bold uppercase tracking-wider accent-bg text-white transition-all">View 1</button>
                                 <button type="button" onclick="setHeroImage(1)" id="hero-btn-1" class="px-2.5 py-1 rounded-full text-[10px] font-tech font-bold uppercase tracking-wider text-slate-300 hover:text-white transition-all">View 2</button>
                                 <button type="button" onclick="setHeroImage(2)" id="hero-btn-2" class="px-2.5 py-1 rounded-full text-[10px] font-tech font-bold uppercase tracking-wider text-slate-300 hover:text-white transition-all">View 3</button>
                             </div>
-
-                            <!-- Floating Bottom HUD -->
                             <div class="tilt-content absolute bottom-4 left-4 right-4 flex items-center justify-between glass rounded-xl px-4 py-3 border border-white/15">
                                 <div>
                                     <p class="text-[10px] font-tech uppercase tracking-widest text-slate-400">Active Finish</p>
                                     <p id="active-color-name" class="text-sm font-bold text-white">Icon Performance Blue</p>
                                 </div>
-                                <div class="flex items-center gap-2">
-                                    <span class="w-7 h-7 rounded-full accent-bg shadow-lg border-2 border-white"></span>
-                                </div>
+                                <span class="w-7 h-7 rounded-full accent-bg shadow-lg border-2 border-white"></span>
                             </div>
                         </div>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
@@ -397,20 +273,16 @@
                 </div>
                 <div class="flex flex-wrap items-center justify-center gap-2.5">
                     <button onclick="setTheme('blue')" class="px-4 py-2 rounded-xl bg-blue-600/20 border border-blue-500/50 hover:bg-blue-600/40 text-xs font-bold text-white flex items-center gap-2 transition-all">
-                        <span class="w-3 h-3 rounded-full bg-[#0055FF]"></span>
-                        Icon Blue
+                        <span class="w-3 h-3 rounded-full bg-[#0055FF]"></span> Icon Blue
                     </button>
                     <button onclick="setTheme('ice')" class="px-4 py-2 rounded-xl bg-cyan-500/20 border border-cyan-400/50 hover:bg-cyan-500/40 text-xs font-bold text-white flex items-center gap-2 transition-all">
-                        <span class="w-3 h-3 rounded-full bg-[#00D2FF]"></span>
-                        Ceramic Ice
+                        <span class="w-3 h-3 rounded-full bg-[#00D2FF]"></span> Ceramic Ice
                     </button>
                     <button onclick="setTheme('redline')" class="px-4 py-2 rounded-xl bg-rose-600/20 border border-rose-500/50 hover:bg-rose-600/40 text-xs font-bold text-white flex items-center gap-2 transition-all">
-                        <span class="w-3 h-3 rounded-full bg-[#E11D48]"></span>
-                        Redline Black
+                        <span class="w-3 h-3 rounded-full bg-[#E11D48]"></span> Redline Black
                     </button>
                     <button onclick="setTheme('kamo')" class="px-4 py-2 rounded-xl bg-lime-500/20 border border-lime-400/50 hover:bg-lime-500/40 text-xs font-bold text-white flex items-center gap-2 transition-all">
-                        <span class="w-3 h-3 rounded-full bg-[#84CC16]"></span>
-                        Tech Kamo
+                        <span class="w-3 h-3 rounded-full bg-[#84CC16]"></span> Tech Kamo
                     </button>
                 </div>
             </div>
@@ -423,15 +295,9 @@
             <div class="text-center max-w-2xl mx-auto mb-12 reveal">
                 <span class="accent-text font-tech font-bold text-sm tracking-[0.25em] uppercase">Interactive Perspective</span>
                 <h2 class="font-display text-3xl sm:text-4xl font-black mt-2 text-white">3D Coverflow Gallery</h2>
-                <p class="text-slate-400 mt-3 text-sm sm:text-base">
-                    Click cards, swipe on mobile, or use your keyboard arrow keys to inspect every angle of the Tracer 9 GT.
-                </p>
+                <p class="text-slate-400 mt-3 text-sm sm:text-base">Click cards, swipe on mobile, or use the arrows to inspect every angle.</p>
             </div>
-
-            <!-- 3D Carousel Stage -->
             <div class="carousel-scene reveal" id="carousel-scene"></div>
-
-            <!-- Controls -->
             <div class="flex items-center justify-center gap-6 mt-8">
                 <button id="prev-btn" aria-label="Previous slide" class="w-12 h-12 rounded-full glass hover:bg-white/15 flex items-center justify-center text-white transition-all hover:scale-110 active:scale-95 border border-white/15">
                     <i class="fa-solid fa-chevron-left text-lg"></i>
@@ -450,61 +316,39 @@
             <div class="text-center max-w-2xl mx-auto mb-14 reveal">
                 <span class="accent-text font-tech font-bold text-sm tracking-[0.25em] uppercase">Engineering Mastery</span>
                 <h2 class="font-display text-3xl sm:text-4xl font-black mt-2 text-white">Built for Distance &amp; Thrill</h2>
-                <p class="text-slate-400 mt-3 text-sm sm:text-base">Move your cursor over each card to experience dynamic 3D tilt depth and specular light glare.</p>
             </div>
-
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 perspective-1200">
-                <!-- Card 1 -->
                 <div class="tilt-card glass rounded-3xl overflow-hidden reveal">
                     <div class="relative h-60 overflow-hidden bg-slate-900">
-                        <img
-                            src="https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp"
-                            alt="Yamaha Tracer 9 GT CP3 Engine"
-                            class="w-full h-full object-cover object-center scale-150 transition-transform duration-700 hover:scale-[1.65]"
-                            onerror="this.onerror=null; this.src='https://placehold.co/1080x577/0b0f19/00e5ff?text=CP3+Engine+Core';"
-                        >
+                        <img id="gal-img-0" src="https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp" alt="Engine" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0b0f19/00e5ff?text=CP3+Engine';">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#06080d] via-transparent to-transparent"></div>
                         <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-tech font-bold uppercase tracking-widest accent-bg text-white">Engine</span>
                     </div>
                     <div class="p-6 tilt-content">
                         <h3 class="font-tech text-2xl font-bold text-white mb-2">890cc EU5 CP3 Triple</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Linear, exhilarating torque across the entire rev range with a signature crossplane triple soundtrack and up/down Quick Shift System.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed">Linear, exhilarating torque across the entire rev range with a signature crossplane triple soundtrack.</p>
                     </div>
                 </div>
-
-                <!-- Card 2 -->
-                <div class="tilt-card glass rounded-3xl overflow-hidden reveal" style="transition-delay: 100ms;">
+                <div class="tilt-card glass rounded-3xl overflow-hidden reveal">
                     <div class="relative h-60 overflow-hidden bg-slate-900">
-                        <img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsAUJVqxfB-CNUlRKtktN67njE0p3cKGvV22gqXc-WCWKpy--KihVjnUP&s=10"
-                            alt="Yamaha Tracer 9 GT Front Fairing & Suspension"
-                            class="w-full h-full object-cover object-center scale-110 brightness-105 contrast-110 transition-transform duration-700 hover:scale-[1.22]"
-                            onerror="this.onerror=null; this.src='https://placehold.co/1080x577/0b0f19/00e5ff?text=KYB+Suspension';"
-                        >
+                        <img id="gal-img-1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsAUJVqxfB-CNUlRKtktN67njE0p3cKGvV22gqXc-WCWKpy--KihVjnUP&s=10" alt="Chassis" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0b0f19/0055ff?text=Chassis';">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#06080d] via-transparent to-transparent"></div>
                         <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-tech font-bold uppercase tracking-widest accent-bg text-white">Chassis</span>
                     </div>
                     <div class="p-6 tilt-content">
-                        <h3 class="font-tech text-2xl font-bold text-white mb-2">KYB Electronic Suspension</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Semi-active damping continuously adapts in real time using data from the 6-axis IMU for razor-sharp cornering and plush touring comfort.</p>
+                        <h3 id="gal-title-1" class="font-tech text-2xl font-bold text-white mb-2">KYB Electronic Suspension</h3>
+                        <p id="gal-desc-1" class="text-slate-400 text-sm leading-relaxed">Semi-active damping continuously adapts in real time using data from the 6-axis IMU.</p>
                     </div>
                 </div>
-
-                <!-- Card 3 -->
-                <div class="tilt-card glass rounded-3xl overflow-hidden reveal" style="transition-delay: 200ms;">
+                <div class="tilt-card glass rounded-3xl overflow-hidden reveal">
                     <div class="relative h-60 overflow-hidden bg-slate-900">
-                        <img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLTNZOYqHDj5lQC4qdAUC85KpCrEaewcwwBSKqmtjAE3h8tmB_7kHRZCs&s=10"
-                            alt="Yamaha Tracer Touring Comfort"
-                            class="w-full h-full object-cover object-center scale-105 brightness-95 contrast-108 transition-transform duration-700 hover:scale-[1.18]"
-                            onerror="this.onerror=null; this.src='https://placehold.co/1080x577/0b0f19/00e5ff?text=Sport+Touring+Stance';"
-                        >
+                        <img id="gal-img-2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLTNZOYqHDj5lQC4qdAUC85KpCrEaewcwwBSKqmtjAE3h8tmB_7kHRZCs&s=10" alt="Character" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0b0f19/ffffff?text=Character';">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#06080d] via-transparent to-transparent"></div>
-                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-tech font-bold uppercase tracking-widest accent-bg text-white">Touring</span>
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-tech font-bold uppercase tracking-widest accent-bg text-white">Character</span>
                     </div>
                     <div class="p-6 tilt-content">
-                        <h3 class="font-tech text-2xl font-bold text-white mb-2">Cornering Lights &amp; Hard Cases</h3>
-                        <p class="text-slate-400 text-sm leading-relaxed">Color-matched hard side cases, heated grips, cruise control, and adaptive LED cornering headlights come standard on every GT.</p>
+                        <h3 id="gal-title-2" class="font-tech text-2xl font-bold text-white mb-2">Cornering Lights &amp; Hard Cases</h3>
+                        <p id="gal-desc-2" class="text-slate-400 text-sm leading-relaxed">Color-matched hard side cases, heated grips, cruise control, and adaptive LED headlights.</p>
                     </div>
                 </div>
             </div>
@@ -517,567 +361,295 @@
             <div class="text-center max-w-2xl mx-auto mb-16 reveal">
                 <span class="accent-text font-tech font-bold text-sm tracking-[0.25em] uppercase">Precision Figures</span>
                 <h2 class="font-display text-3xl sm:text-4xl font-black mt-2 text-white">Technical Specifications</h2>
-                <p class="text-slate-400 mt-3 text-sm sm:text-base">Japanese engineering built around lightweight agility, intelligent electronics, and effortless power.</p>
             </div>
-
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 perspective-1200">
-                <!-- Spec 1 -->
                 <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal">
                     <div class="tilt-content">
-                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text">
-                            <i class="fa-solid fa-gears"></i>
-                        </div>
+                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text"><i class="fa-solid fa-gears"></i></div>
                         <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Engine</div>
-                        <div class="font-display text-3xl font-black text-white">
-                            <span class="counter" data-target="890">0</span><span class="text-base accent-text ml-1">cc</span>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2">CP3 inline 3-cylinder, liquid-cooled, DOHC</p>
+                        <div class="font-display text-3xl font-black text-white"><span class="counter" data-target="890">890</span><span class="text-base accent-text ml-1">cc</span></div>
+                        <p class="text-xs text-slate-400 mt-2">CP3 inline 3-cylinder, liquid-cooled</p>
                     </div>
                 </div>
-
-                <!-- Spec 2 -->
-                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal" style="transition-delay: 60ms;">
+                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal">
                     <div class="tilt-content">
-                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text">
-                            <i class="fa-solid fa-bolt"></i>
-                        </div>
+                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text"><i class="fa-solid fa-bolt"></i></div>
                         <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Peak Power</div>
-                        <div class="font-display text-3xl font-black text-white">
-                            <span class="counter" data-target="119">0</span><span class="text-base accent-text ml-1">HP</span>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2">@ 10,000 rpm with crisp throttle response</p>
+                        <div class="font-display text-3xl font-black text-white"><span class="counter" data-target="119">119</span><span class="text-base accent-text ml-1">HP</span></div>
+                        <p class="text-xs text-slate-400 mt-2">@ 10,000 rpm</p>
                     </div>
                 </div>
-
-                <!-- Spec 3 -->
-                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal" style="transition-delay: 120ms;">
+                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal">
                     <div class="tilt-content">
-                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text">
-                            <i class="fa-solid fa-gauge-max"></i>
-                            <i class="fa-solid fa-tachometer-alt"></i>
-                        </div>
+                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text"><i class="fa-solid fa-tachometer-alt"></i></div>
                         <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Max Torque</div>
-                        <div class="font-display text-3xl font-black text-white">
-                            <span class="counter" data-target="93">0</span><span class="text-base accent-text ml-1">Nm</span>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2">@ 7,000 rpm for effortless overtakes</p>
+                        <div class="font-display text-3xl font-black text-white"><span class="counter" data-target="93">93</span><span class="text-base accent-text ml-1">Nm</span></div>
+                        <p class="text-xs text-slate-400 mt-2">@ 7,000 rpm</p>
                     </div>
                 </div>
-
-                <!-- Spec 4 -->
-                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal" style="transition-delay: 180ms;">
+                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal">
                     <div class="tilt-content">
-                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text">
-                            <i class="fa-solid fa-weight-hanging"></i>
-                        </div>
+                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text"><i class="fa-solid fa-weight-hanging"></i></div>
                         <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Wet Weight</div>
-                        <div class="font-display text-3xl font-black text-white">
-                            <span class="counter" data-target="220">0</span><span class="text-base accent-text ml-1">kg</span>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2">CF die-cast aluminum Deltabox frame</p>
-                    </div>
-                </div>
-
-                <!-- Spec 5 -->
-                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal" style="transition-delay: 240ms;">
-                    <div class="tilt-content">
-                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text">
-                            <i class="fa-solid fa-sliders"></i>
-                        </div>
-                        <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Suspension</div>
-                        <div class="font-tech text-2xl font-bold text-white">KYB Semi-Active</div>
-                        <p class="text-xs text-slate-400 mt-2">Electronically controlled A-1 &amp; A-2 modes</p>
-                    </div>
-                </div>
-
-                <!-- Spec 6 -->
-                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal" style="transition-delay: 300ms;">
-                    <div class="tilt-content">
-                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text">
-                            <i class="fa-solid fa-display"></i>
-                        </div>
-                        <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Cockpit Display</div>
-                        <div class="font-tech text-2xl font-bold text-white">Dual 3.5" / 7" TFT</div>
-                        <p class="text-xs text-slate-400 mt-2">Full-color high-contrast instrument cluster</p>
-                    </div>
-                </div>
-
-                <!-- Spec 7 -->
-                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal" style="transition-delay: 360ms;">
-                    <div class="tilt-content">
-                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text">
-                            <i class="fa-solid fa-microchip"></i>
-                        </div>
-                        <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Electronics</div>
-                        <div class="font-display text-3xl font-black text-white">
-                            <span class="counter" data-target="6">0</span><span class="text-base accent-text ml-1">-Axis IMU</span>
-                        </div>
-                        <p class="text-xs text-slate-400 mt-2">Lean-sensitive TCS, SCS, LIF &amp; Brake Control</p>
-                    </div>
-                </div>
-
-                <!-- Spec 8 -->
-                <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal" style="transition-delay: 420ms;">
-                    <div class="tilt-content">
-                        <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text">
-                            <i class="fa-solid fa-forward-fast"></i>
-                        </div>
-                        <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Transmission</div>
-                        <div class="font-tech text-2xl font-bold text-white">Quick Shift (QSS)</div>
-                        <p class="text-xs text-slate-400 mt-2">Clutchless up &amp; down shifting standard</p>
+                        <div class="font-display text-3xl font-black text-white"><span id="spec-weight" class="counter" data-target="220">220</span><span class="text-base accent-text ml-1">kg</span></div>
+                        <p id="spec-weight-note" class="text-xs text-slate-400 mt-2">Fully fueled and ready to tour</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="py-12 border-t border-white/10 relative z-10 bg-black/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div class="flex items-center gap-3">
-                <div class="w-9 h-9 rounded-xl accent-bg flex items-center justify-center">
-                    <i class="fa-solid fa-motorcycle text-white"></i>
-                </div>
-                <div>
-                    <span class="font-display font-black text-white text-base block leading-none">TRACER 9 GT</span>
-                    <span class="text-[10px] text-slate-400 font-tech tracking-widest uppercase">Roads of Life</span>
-                </div>
+    <!-- TEST RIDE MODAL -->
+    <div id="test-ride-modal" class="modal-backdrop fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="modal-panel glass rounded-3xl max-w-md w-full p-6 sm:p-8 border border-white/15 space-y-5">
+            <div class="flex items-center justify-between">
+                <h3 class="font-display text-xl font-black text-white">Book Test Ride</h3>
+                <button onclick="closeModal()" class="text-slate-400 hover:text-white text-xl"><i class="fa-solid fa-xmark"></i></button>
             </div>
-            <p class="text-slate-400 text-xs sm:text-sm text-center">
-                Interactive 3D Sport Touring Showcase • Built with Modern WebGL-Style CSS 3D &amp; Canvas
-            </p>
-            <div class="inline-flex items-center gap-2 glass px-4 py-2 rounded-full border border-white/10">
-                <i class="fa-solid fa-code text-xs accent-text"></i>
-                <span class="text-xs sm:text-sm font-tech font-bold tracking-wider text-slate-200">
-                    Created by <span class="accent-text">Ferjani Moemen</span>
-                </span>
-            </div>
-            <a href="#hero" class="w-10 h-10 rounded-full glass flex items-center justify-center text-slate-300 hover:text-white hover:scale-110 transition-all" aria-label="Back to top">
-                <i class="fa-solid fa-arrow-up"></i>
-            </a>
-        </div>
-    </footer>
-
-    <!-- BOOK TEST RIDE MODAL -->
-    <div id="test-ride-modal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
-        <div class="modal-panel glass rounded-3xl max-w-md w-full p-6 sm:p-8 border border-white/15 relative">
-            <button onclick="closeModal()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-slate-300 hover:text-white transition-colors">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="mb-6">
-                <span class="accent-text font-tech font-bold text-xs tracking-[0.25em] uppercase">Experience It Firsthand</span>
-                <h3 class="font-display text-2xl font-black text-white mt-1">Book a Test Ride</h3>
-                <p class="text-slate-400 text-sm mt-1">Reserve your session on the Yamaha Tracer 9 GT.</p>
-            </div>
-
-            <form id="ride-form" class="space-y-4">
-                <div>
-                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Full Name</label>
-                    <input type="text" required placeholder="Alex Mercer" class="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white text-sm focus:outline-none focus:border-blue-500">
-                </div>
-                <div>
-                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Email Address</label>
-                    <input type="email" required placeholder="alex@example.com" class="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/15 text-white text-sm focus:outline-none focus:border-blue-500">
-                </div>
-                <div>
-                    <label class="block text-xs font-semibold text-slate-300 mb-1.5">Preferred Livery</label>
-                    <select id="modal-color-select" class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-white/15 text-white text-sm focus:outline-none focus:border-blue-500">
-                        <option value="Icon Performance Blue">Icon Performance Blue</option>
-                        <option value="Ceramic Ice">Ceramic Ice</option>
-                        <option value="Redline Midnight Black">Redline Midnight Black</option>
-                        <option value="Tech Kamo">Tech Kamo</option>
-                    </select>
-                </div>
-                <button type="submit" class="btn-glow w-full py-3 rounded-xl font-bold text-white text-sm mt-2">
-                    Confirm Request
-                </button>
+            <form onsubmit="submitTestRide(event)" class="space-y-4">
+                <input type="text" required placeholder="Full Name" class="w-full bg-slate-950/80 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none">
+                <input type="tel" required placeholder="Phone Number" class="w-full bg-slate-950/80 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none">
+                <button type="submit" class="btn-glow w-full py-3 rounded-xl font-bold text-white text-sm">Confirm Request</button>
             </form>
-
-            <!-- Confirmation Message (Replaces alert) -->
-            <div id="ride-success" class="hidden text-center py-6 space-y-3">
-                <div class="w-14 h-14 rounded-full accent-bg/20 border accent-border flex items-center justify-center mx-auto text-2xl accent-text">
-                    <i class="fa-solid fa-check"></i>
-                </div>
-                <h4 class="font-display text-xl font-bold text-white">Request Received!</h4>
-                <p class="text-sm text-slate-300">Your Tracer 9 GT test ride inquiry has been submitted. Our dealer team will contact you shortly.</p>
-                <button onclick="closeModal()" class="glass px-6 py-2 rounded-xl text-sm font-bold text-white hover:bg-white/10 mt-2">Done</button>
-            </div>
+            <p id="modal-msg" class="text-xs text-emerald-400 hidden text-center">Request received! We'll contact you soon.</p>
         </div>
     </div>
 
-    <!-- JAVASCRIPT LOGIC -->
+    <!-- FOOTER WITH CREDITS & VISITOR COUNTER -->
+    <footer class="relative z-10 py-10 border-t border-white/10 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col items-center justify-center gap-4 text-center">
+            <div class="glass px-6 py-2.5 rounded-full border border-white/15 inline-flex items-center gap-2">
+                <span class="text-slate-400 text-xs font-tech uppercase tracking-widest">Created by</span>
+                <span class="accent-text font-display font-bold text-sm tracking-wider">Ferjani Moemen</span>
+            </div>
+            <div class="mt-1">
+                <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fferjanimoemen3-lgtm.github.io%2Ftracerr%2F" target="_blank" rel="noopener noreferrer">
+                    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fferjanimoemen3-lgtm.github.io%2Ftracerr%2F&label=visitors&labelColor=%23263759&countColor=%23555555&style=plastic&labelStyle=lower" alt="Visitor Counter" class="rounded-md shadow-lg border border-white/10" />
+                </a>
+            </div>
+        </div>
+    </footer>
+
     <script>
-        /* =========================================================
-           1. LIVE COLOR THEME SWITCHER
-        ========================================================= */
-        const themeLabels = {
-            blue: 'Icon Performance Blue',
-            ice: 'Ceramic Ice',
-            redline: 'Redline Midnight Black',
-            kamo: 'Tech Kamo'
+        const bikeData = {
+            tracer9gt: {
+                navTitle: "TRACER 9 GT",
+                navSub: "Yamaha Sport Touring",
+                badge: "Sport Touring Flagship • 890cc CP3",
+                slogan: "Roads of Life",
+                name1: "TRACER",
+                name2: "9 GT",
+                desc: "Engineered to carve mountain passes and conquer continents. Powered by Yamaha's torque-rich 890cc inline-triple CP3 engine, semi-active KYB electronic suspension, and a lean-sensitive 6-axis IMU.",
+                theme: "blue",
+                weight: 220,
+                weightNote: "Fully fueled and ready to tour",
+                gal1Title: "KYB Electronic Suspension",
+                gal1Desc: "Semi-active damping continuously adapts in real time using data from the 6-axis IMU.",
+                gal2Title: "Cornering Lights & Hard Cases",
+                gal2Desc: "Color-matched hard side cases, heated grips, cruise control, and adaptive LED headlights.",
+                images: [
+                    "https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp",
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsAUJVqxfB-CNUlRKtktN67njE0p3cKGvV22gqXc-WCWKpy--KihVjnUP&s=10",
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLTNZOYqHDj5lQC4qdAUC85KpCrEaewcwwBSKqmtjAE3h8tmB_7kHRZCs&s=10"
+                ]
+            },
+            mt09: {
+                navTitle: "MT-09",
+                navSub: "Yamaha Hyper Naked",
+                badge: "Hyper Naked • 890cc CP3",
+                slogan: "Dark Side of Japan",
+                name1: "MT",
+                name2: "09",
+                desc: "Lightweight, aggressive streetfighter focused on razor-sharp agility, raw CP3 triple torque, 6-axis IMU electronics, and pure urban thrill.",
+                theme: "ice",
+                weight: 193,
+                weightNote: "Ultra-light streetfighter",
+                gal1Title: "6-Axis IMU & Quickshifter",
+                gal1Desc: "Lean-sensitive traction, slide control, and lift control paired with crisp up/down shifts.",
+                gal2Title: "Hyper Naked Stance",
+                gal2Desc: "Compact acoustic intake grilles, sculpted tank, and twin-eye LED projector styling.",
+                images: [
+                    "https://imgd.aeplcdn.com/1280x720//n/cw/ec/185941/yamaha-mt-09-left-side-view12.jpeg?isig=0&wm=3&q=75",
+                    "https://imgd.aeplcdn.com/1280x720/n/cw/ec/146943/mt-09-left-front-three-quarter.jpeg?isig=0&q=100",
+                    "https://acidmoto.ch/cms/sites/default/files/styles/large/public/img/beta/e/essai-yamaha-mt-09-race-blu-13_0.jpeg?itok=qeIeW9B5"
+                ]
+            }
         };
 
+        let currentImages = bikeData.tracer9gt.images;
+        let currentIndex = 0;
+        let touchStartX = 0;
+
+        function setHeroImage(index) {
+            document.getElementById('hero-bike-img').src = currentImages[index];
+            for (let i = 0; i < 3; i++) {
+                const btn = document.getElementById(`hero-btn-${i}`);
+                btn.className = i === index
+                    ? "px-2.5 py-1 rounded-full text-[10px] font-tech font-bold uppercase tracking-wider accent-bg text-white transition-all"
+                    : "px-2.5 py-1 rounded-full text-[10px] font-tech font-bold uppercase tracking-wider text-slate-300 hover:text-white transition-all";
+            }
+        }
+
         function setTheme(theme) {
-            document.body.classList.remove('theme-ice', 'theme-redline', 'theme-kamo');
-            if (theme === 'ice') document.body.classList.add('theme-ice');
-            if (theme === 'redline') document.body.classList.add('theme-redline');
-            if (theme === 'kamo') document.body.classList.add('theme-kamo');
-
-            const labelEl = document.getElementById('active-color-name');
-            if (labelEl) labelEl.textContent = themeLabels[theme];
-
-            const modalSelect = document.getElementById('modal-color-select');
-            if (modalSelect) modalSelect.value = themeLabels[theme];
-
-            updateParticleColor();
+            document.body.className = 'bg-grid-pattern selection:bg-blue-600 selection:text-white';
+            const names = { blue: 'Icon Performance Blue', ice: 'Ceramic Ice', redline: 'Redline Black', kamo: 'Tech Kamo' };
+            if (theme !== 'blue') document.body.classList.add(`theme-${theme}`);
+            document.getElementById('active-color-name').textContent = names[theme];
         }
 
-        /* =========================================================
-           2. HERO CANVAS SPEED-LINE PARTICLES
-        ========================================================= */
-        const canvas = document.getElementById('hero-canvas');
-        const ctx = canvas.getContext('2d');
-        let particles = [];
-        let particleColor = '#0055FF';
+        function animateCounters(scope = document) {
+            scope.querySelectorAll('.counter').forEach(counter => {
+                const target = Number(counter.dataset.target || counter.textContent);
+                const duration = 700;
+                const start = performance.now();
 
-        function updateParticleColor() {
-            const style = getComputedStyle(document.body);
-            particleColor = style.getPropertyValue('--accent-primary').trim() || '#0055FF';
-        }
-
-        function resizeCanvas() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
-
-        class SpeedLine {
-            constructor() {
-                this.reset();
-            }
-            reset() {
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.length = Math.random() * 80 + 25;
-                this.speed = Math.random() * 3.8 + 1.2;
-                this.alpha = Math.random() * 0.38 + 0.08;
-                this.width = Math.random() * 2 + 0.5;
-            }
-            update() {
-                this.x += this.speed;
-                if (this.x - this.length > canvas.width) {
-                    this.x = -this.length;
-                    this.y = Math.random() * canvas.height;
+                function tick(now) {
+                    const progress = Math.min((now - start) / duration, 1);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    counter.textContent = Math.round(target * eased);
+                    if (progress < 1) requestAnimationFrame(tick);
                 }
-            }
-            draw() {
-                ctx.beginPath();
-                ctx.strokeStyle = particleColor;
-                ctx.globalAlpha = this.alpha;
-                ctx.lineWidth = this.width;
-                ctx.moveTo(this.x, this.y);
-                ctx.lineTo(this.x - this.length, this.y);
-                ctx.stroke();
-            }
-        }
-
-        for (let i = 0; i < 48; i++) {
-            particles.push(new SpeedLine());
-        }
-
-        function animateCanvas() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            particles.forEach(p => {
-                p.update();
-                p.draw();
+                requestAnimationFrame(tick);
             });
-            requestAnimationFrame(animateCanvas);
         }
 
-        /* =========================================================
-           3. 3D MOUSE-TRACKING TILT & SPECULAR GLARE
-        ========================================================= */
+        function selectBike(key) {
+            const b = bikeData[key];
+            if (!b) return;
+            document.getElementById('nav-title').textContent = b.navTitle;
+            document.getElementById('nav-sub').textContent = b.navSub;
+            document.getElementById('hero-badge').textContent = b.badge;
+            document.getElementById('hero-slogan').textContent = b.slogan;
+            document.getElementById('hero-name-1').textContent = b.name1;
+            document.getElementById('hero-name-2').textContent = b.name2;
+            document.getElementById('hero-desc').textContent = b.desc;
+            document.getElementById('hero-weight-mini').textContent = b.weight;
+            const weightEl = document.getElementById('spec-weight');
+            weightEl.dataset.target = b.weight;
+            weightEl.textContent = b.weight;
+            document.getElementById('spec-weight-note').textContent = b.weightNote;
+            document.getElementById('gal-img-0').src = b.images[0];
+            document.getElementById('gal-img-1').src = b.images[1];
+            document.getElementById('gal-img-2').src = b.images[2];
+            document.getElementById('gal-title-1').textContent = b.gal1Title;
+            document.getElementById('gal-desc-1').textContent = b.gal1Desc;
+            document.getElementById('gal-title-2').textContent = b.gal2Title;
+            document.getElementById('gal-desc-2').textContent = b.gal2Desc;
+            currentImages = b.images;
+            currentIndex = 0;
+            setHeroImage(0);
+            setTheme(b.theme);
+            renderCarousel();
+            animateCounters(document.getElementById('specs'));
+        }
+
+        function openModal() { document.getElementById('test-ride-modal').classList.add('open'); }
+        function closeModal() {
+            document.getElementById('test-ride-modal').classList.remove('open');
+            document.getElementById('modal-msg').classList.add('hidden');
+        }
+        function submitTestRide(e) {
+            e.preventDefault();
+            document.getElementById('modal-msg').classList.remove('hidden');
+        }
+
         document.querySelectorAll('.tilt-card').forEach(card => {
-            card.addEventListener('mousemove', (e) => {
+            card.addEventListener('mousemove', e => {
                 const rect = card.getBoundingClientRect();
                 const x = e.clientX - rect.left;
                 const y = e.clientY - rect.top;
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-
-                const rotateX = ((y - centerY) / centerY) * -9;
-                const rotateY = ((x - centerX) / centerX) * 9;
-
-                card.style.transform = `perspective(1200px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
-                card.style.setProperty('--mouse-x', `${(x / rect.width) * 100}%`);
-                card.style.setProperty('--mouse-y', `${(y / rect.height) * 100}%`);
+                const rx = ((y - rect.height / 2) / (rect.height / 2)) * -8;
+                const ry = ((x - rect.width / 2) / (rect.width / 2)) * 8;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+                card.style.transform = `rotateX(${rx}deg) rotateY(${ry}deg)`;
             });
-
-            card.addEventListener('mouseleave', () => {
-                card.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
-            });
+            card.addEventListener('mouseleave', () => { card.style.transform = 'rotateX(0deg) rotateY(0deg)'; });
         });
 
-        /* =========================================================
-           4. 3D COVERFLOW CAROUSEL (Alternating All 3 Real Tracer 9 GT Photos)
-        ========================================================= */
-        const TRACER_PHOTO_1 = 'https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp';
-        const TRACER_PHOTO_2 = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsAUJVqxfB-CNUlRKtktN67njE0p3cKGvV22gqXc-WCWKpy--KihVjnUP&s=10';
-        const TRACER_PHOTO_3 = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLTNZOYqHDj5lQC4qdAUC85KpCrEaewcwwBSKqmtjAE3h8tmB_7kHRZCs&s=10';
-        const TRACER_FALLBACK = 'https://placehold.co/1080x577/0b0f19/00e5ff?text=Yamaha+Tracer+9+GT';
-
-        const heroImages = [TRACER_PHOTO_1, TRACER_PHOTO_2, TRACER_PHOTO_3];
-        function setHeroImage(index) {
-            const img = document.getElementById('hero-bike-img');
-            if (img) img.src = heroImages[index];
-
-            heroImages.forEach((_, i) => {
-                const btn = document.getElementById(`hero-btn-${i}`);
-                if (!btn) return;
-                if (i === index) {
-                    btn.className = 'px-2.5 py-1 rounded-full text-[10px] font-tech font-bold uppercase tracking-wider accent-bg text-white transition-all';
-                } else {
-                    btn.className = 'px-2.5 py-1 rounded-full text-[10px] font-tech font-bold uppercase tracking-wider text-slate-300 hover:text-white transition-all';
-                }
-            });
-        }
-
-        const slides = [
-            {
-                tag: 'Full Profile',
-                title: 'Sport-Touring Silhouette',
-                subtitle: 'Aggressive aerodynamic fairing built for high-speed stability',
-                img: TRACER_PHOTO_1,
-                imgStyle: 'object-position: center center; transform: scale(1.0); filter: contrast(1.05) saturate(1.08);',
-                fallback: TRACER_FALLBACK
-            },
-            {
-                tag: 'Front Angle',
-                title: 'Dynamic Tracer 9 GT Stance',
-                subtitle: 'Crisp fairing lines, upright ergonomics & unmistakable presence',
-                img: TRACER_PHOTO_2,
-                imgStyle: 'object-position: center center; transform: scale(1.04); filter: brightness(1.04) contrast(1.1);',
-                fallback: TRACER_FALLBACK
-            },
-            {
-                tag: 'Touring Ready',
-                title: 'Built for Every Horizon',
-                subtitle: 'Balanced long-distance ergonomics & adaptive lighting ready for any road',
-                img: TRACER_PHOTO_3,
-                imgStyle: 'object-position: center center; transform: scale(1.03); filter: brightness(1.02) contrast(1.08);',
-                fallback: TRACER_FALLBACK
-            },
-            {
-                tag: 'Engine Detail',
-                title: '890cc CP3 Engine Core',
-                subtitle: 'Crossplane concept powerplant delivering 119 HP & 93 Nm',
-                img: TRACER_PHOTO_1,
-                imgStyle: 'object-position: center 65%; transform: scale(1.55); filter: contrast(1.15) saturate(1.1);',
-                fallback: TRACER_FALLBACK
-            },
-            {
-                tag: 'Wide View',
-                title: 'Precision Chassis & Control',
-                subtitle: 'Semi-active KYB suspension paired with a lean-sensitive 6-axis IMU',
-                img: TRACER_PHOTO_2,
-                imgStyle: 'object-position: center 45%; transform: scale(1.18); filter: brightness(0.98) contrast(1.08);',
-                fallback: TRACER_FALLBACK
-            }
-        ];
-
-        let currentIndex = 0;
         const scene = document.getElementById('carousel-scene');
-        const dotsContainer = document.getElementById('carousel-dots');
+        const dotsWrap = document.getElementById('carousel-dots');
 
         function renderCarousel() {
             scene.innerHTML = '';
-            dotsContainer.innerHTML = '';
-
-            slides.forEach((slide, i) => {
+            dotsWrap.innerHTML = '';
+            currentImages.forEach((img, i) => {
+                const offset = i - currentIndex;
                 const card = document.createElement('div');
-                card.className = 'carousel-card';
-                card.innerHTML = `
-                    <img src="${slide.img}" alt="${slide.title}" style="${slide.imgStyle}" class="w-full h-full object-cover transition-transform duration-700" onerror="this.onerror=null; this.src='${slide.fallback}';">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/25 to-transparent"></div>
-                    <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[10px] font-tech font-bold uppercase tracking-widest accent-bg text-white">${slide.tag}</span>
-                    <div class="absolute bottom-5 left-5 right-5">
-                        <h3 class="font-display text-xl sm:text-2xl font-black text-white">${slide.title}</h3>
-                        <p class="text-xs sm:text-sm text-slate-300 mt-1">${slide.subtitle}</p>
-                    </div>
-                `;
-                card.addEventListener('click', () => {
-                    currentIndex = i;
-                    updateCarousel();
-                });
+                card.className = `carousel-card ${i === currentIndex ? 'active' : ''}`;
+                card.innerHTML = `<img src="${img}" class="w-full h-full object-cover" alt="Bike View ${i + 1}" onerror="this.onerror=null;this.src='https://placehold.co/1080x720/0b0f19/00e5ff?text=Yamaha+Angle+${i + 1}';">`;
+                const tx = offset * 260;
+                const tz = i === currentIndex ? 120 : -140 - Math.abs(offset) * 60;
+                const ry = offset * -22;
+                card.style.transform = `translateX(${tx}px) translateZ(${tz}px) rotateY(${ry}deg)`;
+                card.style.opacity = Math.abs(offset) > 2 ? 0 : (i === currentIndex ? 1 : 0.65);
+                card.style.zIndex = 10 - Math.abs(offset);
+                card.onclick = () => { currentIndex = i; renderCarousel(); };
                 scene.appendChild(card);
 
                 const dot = document.createElement('button');
-                dot.setAttribute('aria-label', `Go to slide ${i + 1}`);
-                dot.addEventListener('click', () => {
-                    currentIndex = i;
-                    updateCarousel();
-                });
-                dotsContainer.appendChild(dot);
-            });
-
-            updateCarousel();
-        }
-
-        function updateCarousel() {
-            const cards = document.querySelectorAll('.carousel-card');
-            const dots = dotsContainer.querySelectorAll('button');
-            const total = cards.length;
-
-            cards.forEach((card, i) => {
-                let offset = i - currentIndex;
-                if (offset > total / 2) offset -= total;
-                if (offset < -total / 2) offset += total;
-
-                if (offset === 0) {
-                    card.classList.add('active');
-                    card.style.transform = 'translateX(0px) translateZ(130px) rotateY(0deg)';
-                    card.style.zIndex = 10;
-                    card.style.opacity = 1;
-                } else if (offset === 1 || offset === -1) {
-                    card.classList.remove('active');
-                    card.style.transform = `translateX(${offset * 280}px) translateZ(-90px) rotateY(${offset * -28}deg)`;
-                    card.style.zIndex = 5;
-                    card.style.opacity = 0.6;
-                } else {
-                    card.classList.remove('active');
-                    card.style.transform = 'translateX(0px) translateZ(-280px) scale(0.7)';
-                    card.style.zIndex = 1;
-                    card.style.opacity = 0;
-                }
-            });
-
-            dots.forEach((dot, i) => {
-                if (i === currentIndex) {
-                    dot.className = 'w-8 h-2.5 rounded-full accent-bg transition-all duration-300';
-                } else {
-                    dot.className = 'w-2.5 h-2.5 rounded-full bg-white/30 hover:bg-white/60 transition-all duration-300';
-                }
+                dot.className = `h-2 rounded-full transition-all ${i === currentIndex ? 'w-8 accent-bg' : 'w-2 bg-white/30'}`;
+                dot.onclick = () => { currentIndex = i; renderCarousel(); };
+                dotsWrap.appendChild(dot);
             });
         }
-
-        function nextSlide() {
-            currentIndex = (currentIndex + 1) % slides.length;
-            updateCarousel();
-        }
-        function prevSlide() {
-            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
-            updateCarousel();
-        }
-
-        document.getElementById('next-btn').addEventListener('click', nextSlide);
-        document.getElementById('prev-btn').addEventListener('click', prevSlide);
-
-        // Keyboard navigation
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'ArrowRight') nextSlide();
-            if (e.key === 'ArrowLeft') prevSlide();
-            if (e.key === 'Escape') closeModal();
-        });
-
-        // Touch Swipe support
-        let touchStartX = 0;
-        scene.addEventListener('touchstart', (e) => {
-            touchStartX = e.changedTouches[0].screenX;
-        }, { passive: true });
-        scene.addEventListener('touchend', (e) => {
-            const diff = e.changedTouches[0].screenX - touchStartX;
-            if (Math.abs(diff) > 45) {
-                diff < 0 ? nextSlide() : prevSlide();
+        document.getElementById('prev-btn').onclick = () => { currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length; renderCarousel(); };
+        document.getElementById('next-btn').onclick = () => { currentIndex = (currentIndex + 1) % currentImages.length; renderCarousel(); };
+        scene.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+        scene.addEventListener('touchend', e => {
+            const dx = e.changedTouches[0].screenX - touchStartX;
+            if (Math.abs(dx) > 40) {
+                currentIndex = dx < 0
+                    ? (currentIndex + 1) % currentImages.length
+                    : (currentIndex - 1 + currentImages.length) % currentImages.length;
+                renderCarousel();
             }
         }, { passive: true });
+        renderCarousel();
 
-        /* =========================================================
-           5. SCROLL REVEAL & ANIMATED SPEC COUNTERS
-        ========================================================= */
-        const revealObserver = new IntersectionObserver((entries) => {
+        const navbarEl = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (!navbarEl) return;
+            navbarEl.classList.toggle('py-1', window.scrollY > 24);
+        }, { passive: true });
+
+        const observer = new IntersectionObserver(entries => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('visible');
+                    if (entry.target.querySelector('.counter')) animateCounters(entry.target);
                 }
             });
-        }, { threshold: 0.14 });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-        let countersStarted = false;
-        const counterObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting && !countersStarted) {
-                    countersStarted = true;
-                    document.querySelectorAll('.counter').forEach(counter => {
-                        const target = +counter.getAttribute('data-target');
-                        const duration = 1500;
-                        const start = performance.now();
-
-                        function tick(now) {
-                            const progress = Math.min((now - start) / duration, 1);
-                            const eased = 1 - Math.pow(1 - progress, 3);
-                            counter.textContent = Math.floor(eased * target);
-                            if (progress < 1) {
-                                requestAnimationFrame(tick);
-                            } else {
-                                counter.textContent = target;
-                            }
-                        }
-                        requestAnimationFrame(tick);
-                    });
-                }
+        // Subtle Hero Speed Particles
+        const canvas = document.getElementById('hero-canvas');
+        const ctx = canvas.getContext('2d');
+        function resizeCanvas() { canvas.width = canvas.offsetWidth; canvas.height = canvas.offsetHeight; }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        const lines = Array.from({ length: 24 }, () => ({
+            x: Math.random() * 1400,
+            y: Math.random() * 800,
+            len: 50 + Math.random() * 110,
+            speed: 2 + Math.random() * 4
+        }));
+        function drawLines() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.strokeStyle = 'rgba(0, 229, 255, 0.12)';
+            ctx.lineWidth = 1.2;
+            lines.forEach(l => {
+                ctx.beginPath();
+                ctx.moveTo(l.x, l.y);
+                ctx.lineTo(l.x + l.len, l.y);
+                ctx.stroke();
+                l.x += l.speed;
+                if (l.x > canvas.width) { l.x = -l.len; l.y = Math.random() * canvas.height; }
             });
-        }, { threshold: 0.25 });
-
-        const specsSection = document.getElementById('specs');
-        if (specsSection) counterObserver.observe(specsSection);
-
-        /* =========================================================
-           6. MODAL LOGIC
-        ========================================================= */
-        const modal = document.getElementById('test-ride-modal');
-        const rideForm = document.getElementById('ride-form');
-        const rideSuccess = document.getElementById('ride-success');
-
-        function openModal() {
-            rideForm.classList.remove('hidden');
-            rideSuccess.classList.add('hidden');
-            modal.classList.add('open');
+            requestAnimationFrame(drawLines);
         }
-        function closeModal() {
-            modal.classList.remove('open');
-        }
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) closeModal();
-        });
-        rideForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            rideForm.classList.add('hidden');
-            rideSuccess.classList.remove('hidden');
-        });
-
-        /* =========================================================
-           7. INITIALIZATION
-        ========================================================= */
-        window.onload = function () {
-            updateParticleColor();
-            animateCanvas();
-            renderCarousel();
-        };
+        drawLines();
     </script>
-    <div style="text-align:center; padding:20px;">
-  <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fferjanimoemen3-lgtm.github.io%2Ftracerr%2F" target="_blank" rel="noopener noreferrer">
-    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fferjanimoemen3-lgtm.github.io%2Ftracerr%2F&label=visitors&labelColor=%23263759&countColor=%23555555&style=plastic&labelStyle=lower" alt="Visitor Counter" />
-  </a>
-</div>
 </body>
-    <div style="position:fixed; top:12px; right:12px; z-index:99999;">
-  <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fferjanimoemen3-lgtm.github.io%2Ftracerr%2F" target="_blank" rel="noopener noreferrer">
-    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fferjanimoemen3-lgtm.github.io%2Ftracerr%2F&label=visitors&labelColor=%23263759&countColor=%23555555&style=plastic&labelStyle=lower" alt="Visitor Counter" />
-  </a>
-</div>
-</div>
 </html>
