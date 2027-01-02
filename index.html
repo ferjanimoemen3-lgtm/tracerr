@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yamaha Lineup | Tracer 9 GT, MT-09, MT-07 &amp; Tracer 700</title>
+    <title>Yamaha &amp; Kawasaki Lineup | 3D Showcase</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -142,10 +142,8 @@
         .modal-backdrop.open { opacity: 1; pointer-events: auto; }
         .modal-panel { transform: scale(0.92) translateY(20px); transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
         .modal-backdrop.open .modal-panel { transform: scale(1) translateY(0); }
-
-        /* Larger, clearer selector styling */
         .model-select-box {
-            min-width: 240px;
+            min-width: 260px;
             border: 2px solid var(--accent-primary);
             box-shadow: 0 0 22px var(--accent-glow);
         }
@@ -209,13 +207,21 @@
                         <option value="mt09">MT-09 (890cc)</option>
                         <option value="mt07">MT-07 (689cc)</option>
                         <option value="tracer700">Tracer 700 / GT (689cc)</option>
+                        <option value="z750">Kawasaki Z750 (748cc)</option>
+                        <option value="z800">Kawasaki Z800 (806cc)</option>
+                        <option value="z900">Kawasaki Z900 (948cc)</option>
+                        <option value="z1000">Kawasaki Z1000 (1043cc)</option>
                     </select>
                 </div>
                 <div class="flex flex-wrap items-center gap-2">
-                    <button type="button" onclick="selectBike('tracer9gt')" id="pill-tracer9gt" class="px-3.5 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider accent-bg text-white">Tracer 9 GT</button>
-                    <button type="button" onclick="selectBike('mt09')" id="pill-mt09" class="px-3.5 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">MT-09</button>
-                    <button type="button" onclick="selectBike('mt07')" id="pill-mt07" class="px-3.5 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">MT-07</button>
-                    <button type="button" onclick="selectBike('tracer700')" id="pill-tracer700" class="px-3.5 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">Tracer 700</button>
+                    <button type="button" onclick="selectBike('tracer9gt')" id="pill-tracer9gt" class="px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider accent-bg text-white">Tracer 9 GT</button>
+                    <button type="button" onclick="selectBike('mt09')" id="pill-mt09" class="px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">MT-09</button>
+                    <button type="button" onclick="selectBike('mt07')" id="pill-mt07" class="px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">MT-07</button>
+                    <button type="button" onclick="selectBike('tracer700')" id="pill-tracer700" class="px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">Tracer 700</button>
+                    <button type="button" onclick="selectBike('z750')" id="pill-z750" class="px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">Z750</button>
+                    <button type="button" onclick="selectBike('z800')" id="pill-z800" class="px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">Z800</button>
+                    <button type="button" onclick="selectBike('z900')" id="pill-z900" class="px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">Z900</button>
+                    <button type="button" onclick="selectBike('z1000')" id="pill-z1000" class="px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white">Z1000</button>
                 </div>
             </div>
 
@@ -264,7 +270,7 @@
                 <div class="lg:col-span-6 perspective-1200">
                     <div id="hero-3d-card" class="tilt-card glass-accent rounded-3xl p-3 sm:p-5 animate-float border border-white/15">
                         <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-slate-950">
-                            <img id="hero-bike-img" src="https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp" alt="Yamaha" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" onerror="this.onerror=null;this.src='https://placehold.co/1080x720/0b0f19/00e5ff?text=Yamaha+Showcase';">
+                            <img id="hero-bike-img" src="https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp" alt="Motorcycle" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" onerror="this.onerror=null;this.src='https://placehold.co/1080x720/0b0f19/84cc16?text=Motorcycle+Showcase';">
                             <div class="absolute inset-0 bg-gradient-to-t from-[#06080d] via-transparent to-black/20"></div>
                             <div class="tilt-content absolute top-4 left-4 px-3 py-1 rounded-full glass text-[11px] font-tech font-bold uppercase tracking-widest text-white flex items-center gap-2 border border-white/15">
                                 <i class="fa-solid fa-cube accent-text"></i>
@@ -284,32 +290,6 @@
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- LIVE COLOR THEME SWITCHER BAR -->
-    <section class="py-6 relative z-10">
-        <div class="max-w-5xl mx-auto px-4">
-            <div class="glass rounded-3xl p-4 sm:p-6 flex flex-col md:flex-row items-center justify-between gap-4 border border-white/10">
-                <div class="text-center md:text-left">
-                    <h3 class="font-tech font-bold text-white text-xl tracking-wide uppercase">Live Color Theme Switcher</h3>
-                    <p class="text-xs text-slate-400">Click a livery finish to dynamically shift glowing accents across the experience</p>
-                </div>
-                <div class="flex flex-wrap items-center justify-center gap-2.5">
-                    <button onclick="setTheme('blue')" class="px-4 py-2 rounded-xl bg-blue-600/20 border border-blue-500/50 hover:bg-blue-600/40 text-xs font-bold text-white flex items-center gap-2 transition-all">
-                        <span class="w-3 h-3 rounded-full bg-[#0055FF]"></span> Icon Blue
-                    </button>
-                    <button onclick="setTheme('ice')" class="px-4 py-2 rounded-xl bg-cyan-500/20 border border-cyan-400/50 hover:bg-cyan-500/40 text-xs font-bold text-white flex items-center gap-2 transition-all">
-                        <span class="w-3 h-3 rounded-full bg-[#00D2FF]"></span> Ceramic Ice
-                    </button>
-                    <button onclick="setTheme('redline')" class="px-4 py-2 rounded-xl bg-rose-600/20 border border-rose-500/50 hover:bg-rose-600/40 text-xs font-bold text-white flex items-center gap-2 transition-all">
-                        <span class="w-3 h-3 rounded-full bg-[#E11D48]"></span> Redline Black
-                    </button>
-                    <button onclick="setTheme('kamo')" class="px-4 py-2 rounded-xl bg-lime-500/20 border border-lime-400/50 hover:bg-lime-500/40 text-xs font-bold text-white flex items-center gap-2 transition-all">
-                        <span class="w-3 h-3 rounded-full bg-[#84CC16]"></span> Tech Kamo
-                    </button>
                 </div>
             </div>
         </div>
@@ -346,24 +326,24 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 perspective-1200">
                 <div class="tilt-card glass rounded-3xl overflow-hidden reveal">
                     <div class="relative h-60 overflow-hidden bg-slate-900">
-                        <img id="gal-img-0" src="https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp" alt="Engine" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0b0f19/00e5ff?text=Yamaha+Engine';">
+                        <img id="gal-img-0" src="https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp" alt="Engine" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0b0f19/84cc16?text=Engine';">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#06080d] via-transparent to-transparent"></div>
                         <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-tech font-bold uppercase tracking-widest accent-bg text-white">Engine</span>
                     </div>
                     <div class="p-6 tilt-content">
                         <h3 id="gal-title-0" class="font-tech text-2xl font-bold text-white mb-2">890cc EU5 CP3 Triple</h3>
-                        <p id="gal-desc-0" class="text-slate-400 text-sm leading-relaxed">Linear, exhilarating torque across the entire rev range with a signature triple soundtrack.</p>
+                        <p id="gal-desc-0" class="text-slate-400 text-sm leading-relaxed">Linear, exhilarating torque across the entire rev range.</p>
                     </div>
                 </div>
                 <div class="tilt-card glass rounded-3xl overflow-hidden reveal">
                     <div class="relative h-60 overflow-hidden bg-slate-900">
-                        <img id="gal-img-1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsAUJVqxfB-CNUlRKtktN67njE0p3cKGvV22gqXc-WCWKpy--KihVjnUP&s=10" alt="Chassis" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0b0f19/0055ff?text=Chassis';">
+                        <img id="gal-img-1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsAUJVqxfB-CNUlRKtktN67njE0p3cKGvV22gqXc-WCWKpy--KihVjnUP&s=10" alt="Chassis" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0b0f19/10b981?text=Chassis';">
                         <div class="absolute inset-0 bg-gradient-to-t from-[#06080d] via-transparent to-transparent"></div>
                         <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-[11px] font-tech font-bold uppercase tracking-widest accent-bg text-white">Chassis</span>
                     </div>
                     <div class="p-6 tilt-content">
                         <h3 id="gal-title-1" class="font-tech text-2xl font-bold text-white mb-2">KYB Electronic Suspension</h3>
-                        <p id="gal-desc-1" class="text-slate-400 text-sm leading-relaxed">Semi-active damping continuously adapts in real time using data from the 6-axis IMU.</p>
+                        <p id="gal-desc-1" class="text-slate-400 text-sm leading-relaxed">Semi-active damping continuously adapts in real time.</p>
                     </div>
                 </div>
                 <div class="tilt-card glass rounded-3xl overflow-hidden reveal">
@@ -374,7 +354,7 @@
                     </div>
                     <div class="p-6 tilt-content">
                         <h3 id="gal-title-2" class="font-tech text-2xl font-bold text-white mb-2">Cornering Lights &amp; Hard Cases</h3>
-                        <p id="gal-desc-2" class="text-slate-400 text-sm leading-relaxed">Color-matched hard side cases, heated grips, cruise control, and adaptive LED headlights.</p>
+                        <p id="gal-desc-2" class="text-slate-400 text-sm leading-relaxed">Color-matched hard side cases, heated grips, and cruise control.</p>
                     </div>
                 </div>
             </div>
@@ -394,7 +374,7 @@
                         <div class="w-12 h-12 rounded-2xl accent-bg/20 border accent-border flex items-center justify-center mb-4 text-xl accent-text"><i class="fa-solid fa-gears"></i></div>
                         <div class="text-xs font-tech uppercase tracking-widest text-slate-400 mb-1">Engine</div>
                         <div class="font-display text-3xl font-black text-white"><span id="spec-engine" class="counter" data-target="890">890</span><span class="text-base accent-text ml-1">cc</span></div>
-                        <p id="spec-engine-note" class="text-xs text-slate-400 mt-2">CP3 inline 3-cylinder, liquid-cooled</p>
+                        <p id="spec-engine-note" class="text-xs text-slate-400 mt-2">CP3 inline 3-cylinder</p>
                     </div>
                 </div>
                 <div class="tilt-card glass rounded-3xl p-6 border border-white/10 reveal">
@@ -459,30 +439,15 @@
     <script>
         const bikeData = {
             tracer9gt: {
-                navTitle: "TRACER 9 GT",
-                navSub: "Yamaha Sport Touring",
-                badge: "Sport Touring Flagship • 890cc CP3",
-                slogan: "Roads of Life",
-                name1: "TRACER",
-                name2: "9 GT",
-                desc: "Engineered to carve mountain passes and conquer continents. Powered by Yamaha's torque-rich 890cc inline-triple CP3 engine, semi-active KYB electronic suspension, and a lean-sensitive 6-axis IMU.",
-                theme: "blue",
-                ccLabel: "890cc",
-                platLabel: "CP3 Triple",
-                engine: 890,
-                engineNote: "CP3 inline 3-cylinder, liquid-cooled",
-                power: 119,
-                powerNote: "@ 10,000 rpm",
-                torque: 93,
-                torqueNote: "@ 7,000 rpm",
-                weight: 220,
-                weightNote: "Fully fueled and ready to tour",
-                gal0Title: "890cc EU5 CP3 Triple",
-                gal0Desc: "Linear, exhilarating torque across the entire rev range with a signature triple soundtrack.",
-                gal1Title: "KYB Electronic Suspension",
-                gal1Desc: "Semi-active damping continuously adapts in real time using data from the 6-axis IMU.",
-                gal2Title: "Cornering Lights & Hard Cases",
-                gal2Desc: "Color-matched hard side cases, heated grips, cruise control, and adaptive LED headlights.",
+                navTitle: "TRACER 9 GT", navSub: "Yamaha Sport Touring", badge: "Sport Touring Flagship • 890cc CP3",
+                slogan: "Roads of Life", name1: "TRACER", name2: "9 GT",
+                desc: "Engineered to carve mountain passes and conquer continents with semi-active KYB electronic suspension.",
+                theme: "blue", ccLabel: "890cc", platLabel: "CP3 Triple",
+                engine: 890, engineNote: "CP3 inline 3-cylinder", power: 119, powerNote: "@ 10,000 rpm",
+                torque: 93, torqueNote: "@ 7,000 rpm", weight: 220, weightNote: "Fully fueled and ready to tour",
+                gal0Title: "890cc EU5 CP3 Triple", gal0Desc: "Linear torque across the entire rev range.",
+                gal1Title: "KYB Electronic Suspension", gal1Desc: "Semi-active damping adapts in real time.",
+                gal2Title: "Cornering Lights & Hard Cases", gal2Desc: "Touring luggage, heated grips, and cruise control.",
                 images: [
                     "https://motorz.tn/wp-content/uploads/2025/09/Yamaha-TRACER-9-Prix-en-Tunisie-1080x577.webp",
                     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGsAUJVqxfB-CNUlRKtktN67njE0p3cKGvV22gqXc-WCWKpy--KihVjnUP&s=10",
@@ -490,30 +455,15 @@
                 ]
             },
             mt09: {
-                navTitle: "MT-09",
-                navSub: "Yamaha Hyper Naked",
-                badge: "Hyper Naked • 890cc CP3",
-                slogan: "Dark Side of Japan",
-                name1: "MT",
-                name2: "09",
-                desc: "Lightweight, aggressive streetfighter focused on razor-sharp agility, raw CP3 triple torque, 6-axis IMU electronics, and pure urban thrill.",
-                theme: "ice",
-                ccLabel: "890cc",
-                platLabel: "CP3 Triple",
-                engine: 890,
-                engineNote: "CP3 inline 3-cylinder, liquid-cooled",
-                power: 119,
-                powerNote: "@ 10,000 rpm",
-                torque: 93,
-                torqueNote: "@ 7,000 rpm",
-                weight: 193,
-                weightNote: "Ultra-light streetfighter",
-                gal0Title: "890cc CP3 Torque",
-                gal0Desc: "Explosive mid-range acceleration tuned for rapid city exits and canyon carving.",
-                gal1Title: "6-Axis IMU & Quickshifter",
-                gal1Desc: "Lean-sensitive traction, slide control, and lift control paired with crisp up/down shifts.",
-                gal2Title: "Hyper Naked Stance",
-                gal2Desc: "Compact acoustic intake grilles, sculpted tank, and twin-eye LED projector styling.",
+                navTitle: "MT-09", navSub: "Yamaha Hyper Naked", badge: "Hyper Naked • 890cc CP3",
+                slogan: "Dark Side of Japan", name1: "MT", name2: "09",
+                desc: "Lightweight streetfighter focused on razor-sharp agility and raw CP3 triple torque.",
+                theme: "ice", ccLabel: "890cc", platLabel: "CP3 Triple",
+                engine: 890, engineNote: "CP3 inline 3-cylinder", power: 119, powerNote: "@ 10,000 rpm",
+                torque: 93, torqueNote: "@ 7,000 rpm", weight: 193, weightNote: "Ultra-light streetfighter",
+                gal0Title: "890cc CP3 Torque", gal0Desc: "Explosive mid-range acceleration.",
+                gal1Title: "6-Axis IMU & Quickshifter", gal1Desc: "Lean-sensitive aids and crisp shifts.",
+                gal2Title: "Hyper Naked Stance", gal2Desc: "Sculpted tank and twin-eye LED styling.",
                 images: [
                     "https://imgd.aeplcdn.com/1280x720//n/cw/ec/185941/yamaha-mt-09-left-side-view12.jpeg?isig=0&wm=3&q=75",
                     "https://imgd.aeplcdn.com/1280x720/n/cw/ec/146943/mt-09-left-front-three-quarter.jpeg?isig=0&q=100",
@@ -521,30 +471,15 @@
                 ]
             },
             mt07: {
-                navTitle: "MT-07",
-                navSub: "Yamaha Hyper Naked",
-                badge: "Agile Twin • 689cc CP2",
-                slogan: "The Torque of MT",
-                name1: "MT",
-                name2: "07",
-                desc: "Featherweight everyday street weapon driven by Yamaha's beloved 689cc CP2 parallel twin—punchy low-end pull, nimble handling, and effortless control.",
-                theme: "redline",
-                ccLabel: "689cc",
-                platLabel: "CP2 Twin",
-                engine: 689,
-                engineNote: "CP2 2-cylinder, 270-deg crank",
-                power: 73,
-                powerNote: "@ 8,750 rpm",
-                torque: 67,
-                torqueNote: "@ 6,500 rpm",
-                weight: 184,
-                weightNote: "Light, flickable wet weight",
-                gal0Title: "689cc CP2 Crossplane Twin",
-                gal0Desc: "Instant throttle response with a 270-degree crank firing interval for strong traction.",
-                gal1Title: "Tubular Backbone Chassis",
-                gal1Desc: "Compact geometry built for tight traffic filtering and playful weekend corners.",
-                gal2Title: "Minimalist Street Cockpit",
-                gal2Desc: "Tapered aluminum handlebars, sharp LED headlight mask, and low seat height.",
+                navTitle: "MT-07", navSub: "Yamaha Hyper Naked", badge: "Agile Twin • 689cc CP2",
+                slogan: "The Torque of MT", name1: "MT", name2: "07",
+                desc: "Featherweight everyday street weapon driven by Yamaha's 689cc CP2 parallel twin.",
+                theme: "redline", ccLabel: "689cc", platLabel: "CP2 Twin",
+                engine: 689, engineNote: "CP2 2-cylinder", power: 73, powerNote: "@ 8,750 rpm",
+                torque: 67, torqueNote: "@ 6,500 rpm", weight: 184, weightNote: "Light, flickable wet weight",
+                gal0Title: "689cc CP2 Twin", gal0Desc: "Instant throttle response with 270-deg crank.",
+                gal1Title: "Tubular Backbone", gal1Desc: "Built for tight traffic and corners.",
+                gal2Title: "Street Cockpit", gal2Desc: "Low seat height and sharp LED mask.",
                 images: [
                     "https://imgcdn.zigwheels.co.th/large/gallery/exterior/99/3128/yamaha-mt-07-right-side-viewfull-image-808039.jpg",
                     "https://www.rizoma.com/wp-content/uploads/rizoma/media/5/0513351871_WEB_Gallery_Yamaha_MT07_2025_PT120B_SideView.jpg.jpg",
@@ -552,34 +487,83 @@
                 ]
             },
             tracer700: {
-                navTitle: "TRACER 700",
-                navSub: "Yamaha Sport Touring",
-                badge: "Midweight Tourer • 689cc CP2",
-                slogan: "Turn Up Your Emotions",
-                name1: "TRACER",
-                name2: "700",
-                desc: "Versatile sport tourer combining the lively 689cc CP2 engine with wind protection, upright ergonomics, and optional GT touring luggage.",
-                theme: "kamo",
-                ccLabel: "689cc",
-                platLabel: "CP2 Twin",
-                engine: 689,
-                engineNote: "CP2 2-cylinder, EU5 compliant",
-                power: 73,
-                powerNote: "@ 8,750 rpm",
-                torque: 67,
-                torqueNote: "@ 6,500 rpm",
-                weight: 196,
-                weightNote: "Balanced midweight tourer",
-                gal0Title: "CP2 Touring Calibration",
-                gal0Desc: "Smooth highway cruising paired with confident overtakes on secondary roads.",
-                gal1Title: "Wind Tunnel Fairing",
-                gal1Desc: "Adjustable screen and compact twin LED projector lamps for reduced fatigue.",
-                gal2Title: "GT Long-Range Ready",
-                gal2Desc: "Comfort saddle and side-case mounting points designed for multi-day trips.",
+                navTitle: "TRACER 700", navSub: "Yamaha Sport Touring", badge: "Midweight Tourer • 689cc CP2",
+                slogan: "Turn Up Your Emotions", name1: "TRACER", name2: "700",
+                desc: "Versatile sport tourer combining the 689cc CP2 engine with wind protection.",
+                theme: "kamo", ccLabel: "689cc", platLabel: "CP2 Twin",
+                engine: 689, engineNote: "CP2 2-cylinder", power: 73, powerNote: "@ 8,750 rpm",
+                torque: 67, torqueNote: "@ 6,500 rpm", weight: 196, weightNote: "Balanced midweight tourer",
+                gal0Title: "CP2 Touring Calibration", gal0Desc: "Smooth highway cruising and overtakes.",
+                gal1Title: "Wind Tunnel Fairing", gal1Desc: "Adjustable screen for reduced fatigue.",
+                gal2Title: "GT Long-Range Ready", gal2Desc: "Comfort saddle and luggage mounts.",
                 images: [
                     "https://cdn2.yamaha-motor.eu/prod/product-assets/2025/MT07TRGT/2025-Yamaha-MT07TRGT-EU-Icon_Performance-Studio-002-03.jpg",
                     "https://images.medialinksonline.com/imagestream/387546/8522079.jpg",
                     "https://images.medialinksonline.com/imagestream/391887/9357915.jpg"
+                ]
+            },
+            z750: {
+                navTitle: "Z750", navSub: "Kawasaki Sugomi", badge: "Classic Naked • 748cc Inline-4",
+                slogan: "Raw Four-Cylinder", name1: "Z", name2: "750",
+                desc: "Liquid-cooled 748cc inline-four roadster with muscular street presence.",
+                theme: "kamo", ccLabel: "748cc", platLabel: "Inline-4",
+                engine: 748, engineNote: "DOHC 16-valve inline-4", power: 106, powerNote: "@ 10,500 rpm",
+                torque: 78, torqueNote: "@ 8,300 rpm", weight: 226, weightNote: "Loaded weight reference",
+                gal0Title: "748cc Inline-4", gal0Desc: "High-revving four-cylinder character.",
+                gal1Title: "Steel Frame", gal1Desc: "Stable roadster chassis.",
+                gal2Title: "Street Heritage", gal2Desc: "Iconic mid-2000s naked styling.",
+                images: [
+                    "https://commons.wikimedia.org/wiki/Special:FilePath/Kawasaki%20Z750%20Black.jpg",
+                    "https://commons.wikimedia.org/wiki/Special:FilePath/2008%20Kawasaki%20Z750%20ABS%20Orange.JPG",
+                    "https://commons.wikimedia.org/wiki/Special:FilePath/Kawasaki%20Z750R%20ABS%20right-front%202011%20Tokyo%20Motor%20Show.jpg"
+                ]
+            },
+            z800: {
+                navTitle: "Z800", navSub: "Kawasaki Sugomi", badge: "Streetfighter • 806cc Inline-4",
+                slogan: "Z Is Born Bad", name1: "Z", name2: "800",
+                desc: "Aggressive 806cc inline-four naked bike with sharper bodywork and mid-range punch.",
+                theme: "kamo", ccLabel: "806cc", platLabel: "Inline-4",
+                engine: 806, engineNote: "DOHC inline-4", power: 113, powerNote: "@ 10,200 rpm",
+                torque: 83, torqueNote: "@ 8,000 rpm", weight: 231, weightNote: "ABS wet weight reference",
+                gal0Title: "806cc Inline-4", gal0Desc: "Broader bore and stronger mid-range.",
+                gal1Title: "Uni-Trak Rear", gal1Desc: "Inverted fork and adjustable rear.",
+                gal2Title: "Sharp Armor", gal2Desc: "Angular fairing panels.",
+                images: [
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9y4SlR2NEvHiEnchHHTXgaT8cNY7B1C4QWjq1KRL5rw&s",
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7rNmM7ddIDQvM2HojS1lLwls9JhE98dNhT7UjkX9XM8DvWgysM7OdedI&s=10",
+                    "https://s.alicdn.com/@sc04/kf/H50a0251b61ce418daf3e18ef0f40e965T.jpg"
+                ]
+            },
+            z900: {
+                navTitle: "Z900", navSub: "Kawasaki Sugomi", badge: "Supernaked • 948cc Inline-4",
+                slogan: "Thrill Amplified", name1: "Z", name2: "900",
+                desc: "Trellis-framed 948cc inline-four supernaked balancing agility and high-RPM output.",
+                theme: "kamo", ccLabel: "948cc", platLabel: "Inline-4",
+                engine: 948, engineNote: "Liquid-cooled inline-4", power: 124, powerNote: "@ 9,500 rpm",
+                torque: 98, torqueNote: "@ 7,700 rpm", weight: 213, weightNote: "Curb mass reference",
+                gal0Title: "948cc Inline-4", gal0Desc: "Strong top-end rush.",
+                gal1Title: "Trellis Chassis", gal1Desc: "Lighter handling than Z800.",
+                gal2Title: "Modern Tech", gal2Desc: "Rider aids and TFT instrumentation.",
+                images: [
+                    "https://www.team-bhp.com/sites/default/files/pictures/2025-07/PHOTO20250710194740%202-2776665.jpg",
+                    "https://preview.redd.it/thinking-about-touring-on-a-z900-any-experiences-or-tips-v0-wlr0xjdmt76h1.jpeg?auto=webp&s=86ded6780d8714e175285c6886e809049c88b236",
+                    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtU71j7FuXaH4POb6vRseCFEDwjUWNdkHmy7mhLf3wjnI2lmEdNz6x9b8&s=10"
+                ]
+            },
+            z1000: {
+                navTitle: "Z1000", navSub: "Kawasaki Sugomi", badge: "Flagship Naked • 1043cc Inline-4",
+                slogan: "Litre Street Beast", name1: "Z", name2: "1000",
+                desc: "Big-bore 1043cc inline-four streetfighter with heavy torque and dual front discs.",
+                theme: "kamo", ccLabel: "1043cc", platLabel: "Inline-4",
+                engine: 1043, engineNote: "DOHC inline-4", power: 140, powerNote: "@ 10,000 rpm",
+                torque: 111, torqueNote: "@ 7,300 rpm", weight: 221, weightNote: "Curb weight reference",
+                gal0Title: "1043cc Inline-4", gal0Desc: "Heavy low-to-mid torque.",
+                gal1Title: "Twin-Tube Frame", gal1Desc: "SFF-BP fork setup on later gens.",
+                gal2Title: "Flagship Presence", gal2Desc: "Muscular litre-class stance.",
+                images: [
+                    "https://commons.wikimedia.org/wiki/Special:FilePath/2014%20Kawasaki%20Z1000.JPG",
+                    "https://commons.wikimedia.org/wiki/Special:FilePath/Kawasaki%20Z1000%20right-front%202011%20Tokyo%20Motor%20Show.jpg",
+                    "https://commons.wikimedia.org/wiki/Special:FilePath/2010%20Kawasaki%20Z1000%20at%20the%202009%20Seattle%20International%20Motorcycle%20Show%201.jpg"
                 ]
             }
         };
@@ -610,11 +594,9 @@
                 const target = Number(counter.dataset.target || counter.textContent);
                 const duration = 700;
                 const start = performance.now();
-
                 function tick(now) {
                     const progress = Math.min((now - start) / duration, 1);
-                    const eased = 1 - Math.pow(1 - progress, 3);
-                    counter.textContent = Math.round(target * eased);
+                    counter.textContent = Math.round(target * (1 - Math.pow(1 - progress, 3)));
                     if (progress < 1) requestAnimationFrame(tick);
                 }
                 requestAnimationFrame(tick);
@@ -628,8 +610,8 @@
                 const pill = document.getElementById(`pill-${k}`);
                 if (!pill) return;
                 pill.className = k === key
-                    ? "px-3.5 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider accent-bg text-white"
-                    : "px-3.5 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white";
+                    ? "px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider accent-bg text-white"
+                    : "px-3 py-2 rounded-xl text-xs font-tech font-bold uppercase tracking-wider glass text-slate-200 hover:text-white";
             });
         }
 
@@ -712,7 +694,7 @@
                 const offset = i - currentIndex;
                 const card = document.createElement('div');
                 card.className = `carousel-card ${i === currentIndex ? 'active' : ''}`;
-                card.innerHTML = `<img src="${img}" class="w-full h-full object-cover" alt="Bike View ${i + 1}" onerror="this.onerror=null;this.src='https://placehold.co/1080x720/0b0f19/00e5ff?text=Yamaha+Angle+${i + 1}';">`;
+                card.innerHTML = `<img src="${img}" class="w-full h-full object-cover" alt="Bike View ${i + 1}" onerror="this.onerror=null;this.src='https://placehold.co/1080x720/0b0f19/84cc16?text=Angle+${i + 1}';">`;
                 const tx = offset * 260;
                 const tz = i === currentIndex ? 120 : -140 - Math.abs(offset) * 60;
                 const ry = offset * -22;
@@ -734,9 +716,7 @@
         scene.addEventListener('touchend', e => {
             const dx = e.changedTouches[0].screenX - touchStartX;
             if (Math.abs(dx) > 40) {
-                currentIndex = dx < 0
-                    ? (currentIndex + 1) % currentImages.length
-                    : (currentIndex - 1 + currentImages.length) % currentImages.length;
+                currentIndex = dx < 0 ? (currentIndex + 1) % currentImages.length : (currentIndex - 1 + currentImages.length) % currentImages.length;
                 renderCarousel();
             }
         }, { passive: true });
@@ -764,20 +744,15 @@
         resizeCanvas();
         window.addEventListener('resize', resizeCanvas);
         const lines = Array.from({ length: 24 }, () => ({
-            x: Math.random() * 1400,
-            y: Math.random() * 800,
-            len: 50 + Math.random() * 110,
-            speed: 2 + Math.random() * 4
+            x: Math.random() * 1400, y: Math.random() * 800,
+            len: 50 + Math.random() * 110, speed: 2 + Math.random() * 4
         }));
         function drawLines() {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
             ctx.strokeStyle = 'rgba(0, 229, 255, 0.12)';
             ctx.lineWidth = 1.2;
             lines.forEach(l => {
-                ctx.beginPath();
-                ctx.moveTo(l.x, l.y);
-                ctx.lineTo(l.x + l.len, l.y);
-                ctx.stroke();
+                ctx.beginPath(); ctx.moveTo(l.x, l.y); ctx.lineTo(l.x + l.len, l.y); ctx.stroke();
                 l.x += l.speed;
                 if (l.x > canvas.width) { l.x = -l.len; l.y = Math.random() * canvas.height; }
             });
